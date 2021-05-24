@@ -1,0 +1,1 @@
+- vérifier que la navbar et le footer sont à jour
