@@ -4,3 +4,5 @@ HEAD
 
 BODY
 - créer / vérifier que la navbar et le footer sont à jour
+- gérer breadcrumb 
+
